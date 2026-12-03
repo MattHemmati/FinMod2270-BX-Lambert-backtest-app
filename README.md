@@ -10,7 +10,7 @@ Group Members:
 - Marguerite de La Roche
 - Rodrigo Antonio dos Santos Ferro
 
-**Live App:** `[Add Streamlit Community Cloud URL after deployment]`
+**Live App:** `https://finmod2270-bx-lambert-backtest-app-yjddtxhx3mjlccqemk3t9x.streamlit.app/`
 
 ---
 
